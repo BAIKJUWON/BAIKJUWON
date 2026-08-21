@@ -8,9 +8,9 @@
 그리고 인공지능으로 쓸데없는 걸 만드는 걸 좋아합니다.
 
 **잘 되는 것보다 왜 안 되는지 뜯어보는 쪽을 더 좋아합니다.**
-
+**공식 포트폴리오는 밑에 링크를 참고하시오.  V.**
 [Website](http://baikjuwon.com/) ·
-[GitHub](https://github.com/BAIKJUWON)
+[GitHub](https://github.com/BAIKJUWON04)
 
 </div>
 
