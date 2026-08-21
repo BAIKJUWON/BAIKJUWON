@@ -71,9 +71,9 @@ LLM을 꽤 오래 써왔고,
 
 예를 들면:
 
-- C 코드 취약점 분석기 만들기
+- 전공공부 도우미
 - 오래된 코드 다시 살리기
-- 사진/영상 자동 정리
+- 서류만들기
 - 개인용 팬 앱 구상
 - NAS 자동화
 - 문서 자동 정리
@@ -82,40 +82,6 @@ LLM을 꽤 오래 써왔고,
 
 가끔 AI가 코드를 망치고,  
 가끔 제가 AI보다 더 망칩니다.
-
----
-
-## 🧪 이것저것 만든 것
-
-### ESP32 Smart Home
-
-웹에서 ESP32 장치를 제어하는 스마트홈 프로젝트.
-
-👉 https://github.com/BAIKJUWON/AnuHackerton
-
----
-
-### ESP8266 Climate Controller
-
-온습도 센서, 팬, 서보모터, Firebase를 붙여 만든 자동 제어 시스템.
-
-👉 https://github.com/BAIKJUWON/EM_ANU_project_Summer-Hate
-
----
-
-### IoT Smart Doorlock
-
-2019년에 만든 ESP8266 기반 출입 감지 프로젝트.
-
-👉 https://github.com/BAIKJUWON/codefair2019
-
----
-
-### AI C Code Security Analyzer
-
-C 코드를 넣으면 생성형 AI가 취약점을 분석해주는 웹 서비스.
-
-👉 https://github.com/BAIKJUWON/Anu-Dong-a-Hackerton
 
 ---
 
@@ -137,7 +103,7 @@ SPI interface OK
 Camera Open Failure
 ```
 
-딱 이 맛에 임베디드 하는 거 아닙니까 ㅋㅋ
+임베디드가 그렇죠....
 
 ---
 
@@ -174,7 +140,7 @@ NAS 붙이고,
 
 그래도 서버는 돌아갑니다.
 
-[내 장비 보기](https://github.com/BAIKJUWON/BAIKJUWON/blob/main/Sys.md)
+[내 장비 보기](https://github.com/BAIKJUWON/BAIKJUWON/blob/main/system.md)
 
 ---
 
